@@ -1,0 +1,173 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('Lato Font/Lato-Regular.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ChakraPetch';
+    src: url('Chakra Petch Font/ChakraPetch-Bold.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    font-family: 'ChakraPetch', sans-serif; /* A clean, modern font */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Horizontally center the login container */
+    align-items: center; /* Vertically center the login container */
+    min-height: 100vh; /* Ensure body takes at least full viewport height */
+    background-color: rgb(248, 187, 130);  /*Creamy Off-White background for the page */
+    color: rgb(57, 34, 14); /* Dark Brown default text color */
+    box-sizing: border-box; /* Include padding and border in element's total width and height */
+}
+
+/* --- Login Container Styling --- */
+.login-container {
+    background-color: #fff; /* White background for the form card */
+    padding: 40px;
+    border-radius: 12px; /* Nicely rounded corners */
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15); /* Soft, subtle shadow for depth */
+    width: 100%;
+    max-width: 400px; /* Limit width for better readability on large screens */
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid rgba(222, 184, 135, 1); /* Tan/Light Brown subtle border */
+    animation: slideUpFadeIn 0.6s ease-out; /* Gentle entry animation */
+}
+@keyframes slideUpFadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Header Styling --- */
+.login-header {
+    margin-bottom: 30px;
+}
+
+.login-header h1 {
+    font-size: 2.2em; /* Larger heading for prominence */
+    color: rgba(98, 48, 2, 1); /* Dark Brown for the main heading */
+    margin-bottom: 8px;
+}
+
+.login-header p {
+    font-size: 1em;
+    color: rgba(120, 60, 10, 1); /* Medium Brown for sub-heading text */
+    margin-top: 0;
+}
+
+/* --- Error Message Styling --- */
+.error-message {
+    color: #d9534f; /* A standard red for error messages */
+    background-color: #fdd; /* Light red background */
+    border: 1px solid #d9534f;
+    padding: 10px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    display: none; /* Hidden by default, JavaScript will show it */
+    font-size: 0.9em;
+    text-align: left;
+}
+
+/* --- Form Group Styling --- */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; /* Align labels and inputs to the left */
+}
+
+.form-group label {
+    display: block; /* Make labels take full width */
+    margin-bottom: 8px;
+    font-weight: 600; /* Slightly bolder labels */
+    color: rgba(98, 48, 2, 1); /* Dark Brown for labels */
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid rgba(222, 184, 135, 1); /* Tan/Light Brown border for inputs */
+    border-radius: 8px;
+    font-size: 1em;
+    color: rgba(98, 48, 2, 1); /* Dark Brown text in inputs */
+    box-sizing: border-box; /* Ensures padding doesn't push input out of parent */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition on focus */
+}
+
+.form-control:focus {
+    border-color: rgba(120, 60, 10, 1); /* Medium Brown border on focus */
+    outline: none; /* Remove default outline */
+    box-shadow: 0 0 0 3px rgba(120, 60, 10, 0.2); /* Subtle glow on focus */
+}
+
+/* --- Login Button Styling --- */
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background-color: rgba(98, 48, 2, 1); /* Dark Brown button background */
+    color: rgba(255, 231, 210, 1); /* Creamy Off-White text on button */
+    border: none;
+    border-radius: 8px;
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 1.1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Smooth transitions */
+    margin-top: 10px; /* Space above button */
+    letter-spacing: 0.5px;
+}
+
+.login-btn:hover {
+    background-color: rgba(120, 60, 10, 1); /* Medium Brown on hover */
+    transform: translateY(-2px); /* Slight lift effect */
+}
+
+.login-btn:active {
+    background-color: rgba(98, 48, 2, 0.9); /* Slightly darker on click */
+    transform: translateY(0); /* Remove lift */
+}
+
+/* --- Signup and Back Links --- */
+.signup-link,
+.back-link {
+    margin-top: 25px;
+    font-size: 0.95em;
+    color: rgba(120, 60, 10, 1); /* Medium Brown for surrounding text */
+}
+
+.signup-link a,
+.back-link a {
+    color: rgba(98, 48, 2, 1); /* Dark Brown for the links themselves */
+    text-decoration: none; /* Remove underline */
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.signup-link a:hover,
+.back-link a:hover {
+    color: rgba(120, 60, 10, 1); /* Medium Brown on hover */
+    text-decoration: underline; /* Add underline on hover */
+}
+
+.back-link {
+    margin-top: 15px; /* Slightly less margin than signup-link */
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 500px) {
+    .login-container {
+        padding: 25px;
+        margin: 20px; /* Add some margin on smaller screens */
+    }
+
+    .login-header h1 {
+        font-size: 1.8em;
+    }
+
+    .login-btn {
+        padding: 12px;
+        font-size: 1em;
+    }
+}

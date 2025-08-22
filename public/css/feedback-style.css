@@ -1,0 +1,678 @@
+/*================FEEDBACK====================*/
+
+@font-face {
+    font-family: 'Lato';
+    src: url('/Lato Font/Lato-Regular.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ChakraPetch';
+    src: url('/Chakra Petch Font/ChakraPetch-Bold.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background-color: rgba(255, 218, 185, 1);
+}
+
+.header-nav-iframe {
+    width: 100%;
+    height: 200px; /* Further increased height to accommodate the full header and navigation */
+    border: none;
+    margin: 0;
+    display: block;
+    background-color: rgba(255, 231, 210, 1);
+}
+
+
+/* --- Header Styles --- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: left;
+    padding: 10px;
+    margin: 0;
+    background-color: rgba(255, 231, 210, 1);
+    width: 100%;
+    max-height:150px;
+    box-sizing: border-box;
+}
+.logo-left{
+    margin-top: -30px;
+}
+.logo-left, .logo-right {
+    flex-shrink: 0;
+}
+
+.header-text-container {
+    text-align: left;
+    flex-grow: 1;
+    margin: 20px;
+}
+
+.header-text-container big {
+    color: rgba(98, 48, 2, 1);
+    font-size: 30px;
+    font-family: 'Lato', sans-serif;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.underline-group {
+    display: flex;
+    flex-direction: column; 
+    align-items: left;
+    margin-top: -10px;
+    margin-bottom: 5px;
+}
+
+.underline-line {
+    background-color: black;
+    height: 2px;
+    width: 300px;
+    margin: 1px 0;
+    display: block;
+}
+
+.department-tagline {
+    color: rgba(98, 48, 2, 1);
+    font-size: 25px;
+    font-family: 'Lato', sans-serif;
+    font-weight: normal;
+    display: block;
+    margin-top: 5px;
+}
+
+.logo2 {
+    margin-right: 20px;
+    display: block;
+}
+
+/* --- Navigation Bar Styles --- */
+.main-navigation {
+    width: 100%;
+    background-color: rgba(98, 48, 2, 1);
+    box-sizing: border-box;
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.nav-list li {
+    position: relative;
+    border-right: 1px solid  rgba(98, 48, 2, 1) ;
+}
+
+.nav-list li:last-child {
+    border-right: none;
+}
+
+.nav-link {
+    display: block;
+    padding: 12px 18px;
+    text-decoration: none;
+    color: white;
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 0.95em;
+    white-space: nowrap;
+}
+
+.nav-link:hover {
+    background-color: rgba(120, 60, 10, 1);
+}
+
+.dropdown-list {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: rgba(98, 48, 2, 1);
+    z-index: 10;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    min-width: 160px;
+    text-align: left;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+    border: 1px solid rgba(120, 60, 10, 1);
+}
+
+.has-dropdown:hover .dropdown-list {
+    display: block;
+}
+
+.dropdown-item {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 0.8em;
+    background-color: rgba(98, 48, 2, 1);
+    border-bottom: 1px solid rgba(120, 60, 10, 1);
+    white-space: nowrap;
+}
+
+.dropdown-item:hover {
+    background-color: rgba(120, 60, 10, 1);
+    color: white;
+}
+
+.dropdown-list li:last-child .dropdown-item {
+    border-bottom: none;
+}
+
+/*------------ main content ------------- */
+
+.main-content-feedback {
+    flex-grow: 1;
+    padding: 30px 20px; /* Increased top/bottom padding */
+    max-width: 900px; /* Optimized width for forms */
+    margin: 30px auto; /* Added top margin for separation */
+    background-color: rgba(255, 218, 185, 1); /* Matches body background */
+    box-sizing: border-box;
+}
+
+.feedback-breadcrumb {
+    padding: 15px 0; /* Adjusted padding */
+    font-family: "ChakraPetch", sans-serif;
+    font-size: 0.95em; /* Slightly larger */
+    text-align: left;
+    color: rgba(98, 48, 2, 0.7); /* Softer breadcrumb color */
+}
+
+.feedback-breadcrumb a {
+    text-decoration: none;
+    color: rgba(98, 48, 2, 0.7);
+    transition: color 0.3s ease;
+}
+
+.feedback-breadcrumb a:hover {
+    color: rgba(98, 48, 2, 1);
+    text-decoration: underline; /* Add underline on hover */
+}
+
+.page-main-heading-feedback {
+    font-family: 'ChakraPetch', sans-serif;
+    text-align: center;
+    margin: 30px 0; /* More vertical spacing */
+    color: rgba(98, 48, 2, 1);
+    font-size: 2em; /* More prominent heading */
+    padding-bottom: 15px;
+    border-bottom: 2px solid rgba(98, 48, 2, 0.5); /* Softer border color */
+    position: relative; /* For potential pseudo-elements */
+}
+.page-main-heading-feedback h1 {
+    margin: 0; /* Remove default h1 margin */
+}
+
+
+.feedback-form-section {
+    margin-top: 40px; /* Increased margin from heading */
+    padding: 40px; /* More generous padding inside the form box */
+    background-color: rgba(255, 231, 210, 1); /* Lighter peach/tan for the form background */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15); /* Stronger, softer shadow */
+    border-radius: 15px;
+    border: 1px solid rgba(255, 218, 185, 1); /* Subtle outer border */
+}
+
+.feedback-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Increased space between form groups */
+}
+
+.form-group {
+    display: flex;
+    flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    align-items: center; /* Vertically center items */
+    margin-bottom: 0; /* Gap handles spacing now */
+}
+
+.form-group label {
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 1.1em;
+    color: rgba(98, 48, 2, 1);
+    flex-basis: 180px; /* Adjusted fixed width for labels */
+    flex-shrink: 0;
+    padding-right: 20px; /* Space between label and input */
+    text-align: right; /* Align labels to the right */
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group textarea {
+    flex-grow: 1; /* Input fields take remaining space */
+    padding: 12px 15px; /* Increased padding for better touch targets */
+    border: 1px solid rgba(98, 48, 2, 0.3); /* Soft border */
+    border-radius: 8px; /* Added border-radius */
+    font-family: 'Lato', sans-serif;
+    font-size: 1.05em; /* Slightly larger font */
+    background-color: rgba(255, 218, 185, 1); /* Matches body background for input */
+    color: #333;
+    outline: none;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease, background-color 0.3s ease;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: rgba(98, 48, 2, 0.5); /* Lighter placeholder text */
+    font-family: 'Lato', sans-serif;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: rgba(98, 48, 2, 0.8);
+    box-shadow: 0 0 8px rgba(98, 48, 2, 0.3); /* More prominent shadow */
+    background-color: rgba(255, 231, 210, 1); /* Subtle background change on focus */
+}
+
+/* Specific styling for Feedback Details textarea */
+.form-group.large-textarea {
+    align-items: flex-start; /* Align label to the top for textarea */
+}
+.form-group.large-textarea label {
+    padding-top: 10px; /* Adjust label top padding for textarea alignment */
+}
+.form-group.large-textarea textarea {
+    min-height: 150px; /* Increased height for feedback details */
+    resize: vertical;
+}
+
+/* Captcha group styling */
+.form-group.captcha-group {
+    align-items: center;
+    justify-content: space-between; /* Space out captcha elements */
+}
+
+.captcha-display {
+    flex-grow: 1;
+    background-color: rgba(255, 255, 255, 0.8);
+    border: 1px solid rgba(98, 48, 2, 0.3);
+    border-radius: 8px;
+    padding: 10px 15px;
+    text-align: center;
+    font-family:'Courier New', Courier, monospace;
+    font-size: 1.2em; /* Larger captcha text */
+    color: rgba(98, 48, 2, 1);
+    min-height: 40px; /* Ensure a minimum height for display */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 15px;
+    letter-spacing: 2px; /* Add some spacing for readability */
+}
+
+.change-captcha-btn {
+    background-color: rgb(160, 78, 0);
+    color:white;
+    padding: 12px 20px; /* Increased padding */
+    border: none;
+    border-radius: 8px;
+    font-family: 'ChakraPetch', sans-serif;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.2s ease;
+    white-space: nowrap;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.change-captcha-btn:hover {
+    background-color: rgba(98, 48, 2, 1);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 6px rgba(0,0,0,0.15);
+}
+
+/* Form actions (submit/reset buttons) */
+.form-actions {
+    display: flex;
+    justify-content: center;
+    gap: 25px; /* More space between buttons */
+    margin-top: 40px; /* More space from form fields */
+}
+
+.submit-btn,
+.reset-btn {
+    padding: 14px 35px; /* Larger buttons */
+    border: none;
+    border-radius: 8px;
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 1.15em; /* Slightly larger font */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Stronger shadow */
+}
+
+.submit-btn {
+    background-color: rgba(98, 48, 2, 1);
+    color: white;
+}
+
+.submit-btn:hover {
+    background-color: rgba(120, 60, 10, 1);
+    transform: translateY(-3px); /* More pronounced lift */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+.reset-btn {
+    background-color: rgb(160, 78, 0);
+    color: white;
+}
+
+.reset-btn:hover {
+    background-color: rgba(180, 130, 80, 1);
+    transform: translateY(-3px); /* More pronounced lift */
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+}
+
+/* --- Copyright Footer --- */
+.footer-bottom-bar {
+    font-family: 'ChakraPetch', sans-serif;
+    width: 100%;
+    background-color: rgba(98, 48, 2, 1);
+    color: rgba(255, 231, 210, 1);
+    padding: 12px 25px; /* Increased padding */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+    margin-top: auto;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.2); /* Subtle shadow for depth */
+}
+
+.admin-logo-link{
+    order:-1;
+}
+
+.footer-bottom-bar small {
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 14px;
+    color: rgba(255, 231, 210, 1);
+    margin: auto;
+}
+
+.footer-bottom-bar img {
+    height: 25px; /* Slightly larger icon */
+    display: block;
+    filter: invert(0);
+}
+
+/* Validation styling (for JS implementation) */
+.form-group input.invalid,
+.form-group textarea.invalid {
+    border-color: #dc3545; /* Red border for invalid */
+    box-shadow: 0 0 5px rgba(220, 53, 69, 0.5);
+}
+.error-message {
+    color: #dc3545; /* Red text for error messages */
+    font-size: 0.85em;
+    margin-top: 5px;
+    display: block; /* Ensure it takes its own line */
+    width: 100%; /* Take full width */
+    text-align: left;
+    padding-left: calc(180px + 20px); /* Align with input field */
+    box-sizing: border-box;
+}
+
+/* --- Responsive Adjustments --- */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+        align-items: center; /* Center items on small screens */
+    }
+    .header-text-container {
+        margin: 10px 0;
+    }
+    .logo-left, .logo-right {
+        margin: 0; /* Remove specific margins */
+    }
+    .underline-group {
+        align-items: center; /* Center lines on small screens */
+    }
+
+    .nav-list {
+        flex-direction: column;
+        align-items: center;
+    }
+    .nav-list li {
+        width: 100%;
+        border-right: none;
+        border-bottom: 1px solid rgba(120, 60, 10, 1); /* Consistent border */
+    }
+    .nav-list li:last-child {
+        border-bottom: none;
+    }
+    .dropdown-list {
+        position: static;
+        width: 100%;
+        box-shadow: none;
+        border: none;
+        background-color: rgba(98, 48, 2, 0.9); /* Slightly transparent */
+    }
+    .dropdown-list li a {
+        padding-left: 40px; /* More padding for nested items */
+        border-bottom: 1px solid rgba(120, 60, 10, 1);
+    }
+    .dropdown-list li:last-child a {
+        border-bottom: none;
+    }
+
+    /* Form specific responsive adjustments */
+    .feedback-form-section {
+        padding: 20px; /* Less padding on small screens */
+        margin: 20px auto;
+    }
+    .form-group {
+        flex-direction: column; /* Stack label and input */
+        align-items: flex-start; /* Align all to start */
+    }
+    .form-group label {
+        flex-basis: auto; /* Remove fixed width */
+        width: 100%; /* Take full width */
+        text-align: left; /* Align labels to the left */
+        margin-right: 0;
+        margin-bottom: 5px; /* Space between label and input */
+        padding-top: 0; /* Remove padding */
+    }
+    .form-group input[type="text"],
+    .form-group input[type="email"],
+    .form-group input[type="tel"],
+    .form-group textarea {
+        width: 100%; /* Full width inputs */
+    }
+    .form-group.large-textarea label {
+        padding-top: 0;
+    }
+    .form-group.captcha-group {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .captcha-display {
+        width: 100%;
+        margin-right: 0;
+        margin-bottom: 10px;
+    }
+    .change-captcha-btn {
+        width: 100%;
+    }
+    .error-message {
+        padding-left: 0; /* No padding for error messages */
+    }
+    .form-actions {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .submit-btn, .reset-btn {
+        width: 100%;
+    }
+
+
+    /* Existing responsive adjustments from other sections */
+    .main-content > div,
+    .main-content > img {
+        width: 100%;
+        max-width: unset;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .course-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .course-card {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    .slide2, .slide3 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .slide2 .text-content,
+    .slide3 .text-content-mission {
+        max-width: 90%;
+        text-align: center;
+    }
+    .slide2 img, .slide3 img {
+        width: 90%;
+        max-height: 400px;
+    }
+
+    .contact-and-links-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-section-box {
+        max-width: 90%;
+        min-width: unset;
+    }
+    .footer-section-box h4,
+    .footer-section-box pre,
+    .footer-section-box small,
+    .quick-links-section pre a {
+        text-align: center !important;
+    }
+
+    .footer-bottom-bar {
+        flex-direction: column;
+        padding: 15px;
+    }
+    .footer-bottom-bar small {
+        margin-bottom: 10px;
+        margin-left: 0;
+    }
+    .footer-bottom-bar a {
+        margin-right: 0;
+    }
+}
+
+/* --- Feedback Submission Modal Styles --- */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1000; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgba(98, 48, 2, 0.6); /* Dark brown overlay with transparency */
+    /*display: flex; Use flexbox to center content */
+    align-items: center; /* Center vertically */
+    justify-content: center; /* Center horizontally */
+    -webkit-backdrop-filter: blur(5px); /* For Safari */
+    backdrop-filter: blur(5px); /* Blur effect for background */
+}
+
+.modal-content {
+    background-color: rgba(255, 231, 210, 1); /* Lighter peach/tan from header/form background */
+    margin: auto; /* Centered automatically by flexbox */
+    padding: 30px 40px; /* Generous padding */
+    border: 1px solid rgba(98, 48, 2, 0.3); /* Soft dark brown border */
+    border-radius: 15px; /* Rounded corners */
+    width: 80%; /* Width of the modal */
+    max-width: 500px; /* Max width */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25); /* Stronger shadow */
+    position: relative;
+    text-align: center;
+    font-family: 'Lato', sans-serif;
+    color: rgba(98, 48, 2, 1); /* Dark brown text */
+    animation: fadeIn 0.3s ease-out; /* Simple fade-in animation */
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.modal-content p {
+    font-size: 1.3em; /* Larger message text */
+    margin: 0; /* Remove default paragraph margin */
+    line-height: 1.5;
+}
+
+/* Specific styling for success/error messages */
+.modal-content.success-message p {
+    color: green; /* Standard success green, consider adjusting if green not in palette */
+    /* If you want to strictly adhere to your palette for success/error,
+       you might use a dark brown with a subtle icon or stronger background on the modal */
+    /* Example using palette: */
+    /* color: rgba(98, 48, 2, 1); */
+    /* background-color: rgba(200, 255, 200, 0.8); // A light green from outside palette for emphasis */
+}
+
+.modal-content.error-message p {
+    color: #dc3545; /* Standard error red */
+    /* Example using palette: */
+    /* color: rgba(98, 48, 2, 1); */
+    /* background-color: rgba(255, 200, 200, 0.8); // A light red from outside palette for emphasis */
+}
+
+.close-button {
+    color: rgba(98, 48, 2, 0.8); /* Dark brown, slightly transparent */
+    position: absolute;
+    top: 15px;
+    right: 25px;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.close-button:hover,
+.close-button:focus {
+    color: rgba(98, 48, 2, 1); /* Darker brown on hover */
+    text-decoration: none;
+    cursor: pointer;
+}
+
+/* Responsive adjustments for modal */
+@media (max-width: 600px) {
+    .modal-content {
+        width: 95%;
+        padding: 20px;
+    }
+    .modal-content p {
+        font-size: 1.1em;
+    }
+    .close-button {
+        top: 10px;
+        right: 15px;
+        font-size: 24px;
+    }
+}

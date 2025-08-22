@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pune University - Computer Science Department - Feedback</title>
+    <link rel="stylesheet" href="css/feedback-style.css"/>
+</head>
+<body>
+    <header id="#">
+        <div class="logo-left">
+            <img src="images/pucsd_logo.png" alt="PUCSD Logo" width="200"/>
+        </div>
+        <div class="header-text-container">
+            <big><b>PUNE UNIVERSITY</b></big><br>
+            <div class="underline-group">
+                <h2 class="underline-line"></h2>
+                <h2 class="underline-line"></h2>
+            </div>
+            <small class="department-tagline">Computer Science Department</small>
+        </div>
+        <div class="logo-right">
+            <a href="https://www.unipune.ac.in" target="_blank" ><img src="images/university_logo.png" class="logo2" alt="Pune University Logo" width="140"/></a>
+        </div>
+    </header>
+
+    <nav class="main-navigation">
+        <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li class="has-dropdown">
+                <a class="nav-link">About Us</a>
+                <ul class="dropdown-list">
+                    <li><a href="ourhistory.html" class="dropdown-item">Our History</a></li>
+                    <li><a href="ourmission.html" class="dropdown-item">Our Mission</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a class="nav-link">Courses</a>
+                <ul class="dropdown-list">
+                    <li><a href="mcainfo.html" class="dropdown-item">MCA</a></li>
+                    <li><a href="mscinfo.html" class="dropdown-item">MSC</a></li>
+                </ul>
+            </li>
+            <li><a href="admission.html" class="nav-link">Admissions</a></li>
+            <li><a href="hoddesk.html" class="nav-link">HOD's Desk</a></li>
+            <li class="has-dropdown">
+                <a class="nav-link">People</a>
+                <ul class="dropdown-list">
+                    <li><a href="faculty.html" class="dropdown-item">Faculty</a></li>
+                    <li><a href="students.html" class="dropdown-item">Students</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a class="nav-link">Activity Cells</a>
+                <ul class="dropdown-list">
+                    <li><a href="placement_cell.html" class="dropdown-item">Placement Cell</a></li>
+                    <li><a href="csfg_cell.html" class="dropdown-item">CSFG Cell</a></li>
+                    <li><a href="alumni_cell.html" class="dropdown-item">Alumni Cell</a></li>
+                </ul>
+            </li>
+            <li><a href="sysadmin.html" class="nav-link">System Admin</a></li>
+            <li><a href="newsandevents.html" class="nav-link">News & Events</a></li>
+            <li><a href="contactus.html" class="nav-link">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-content-feedback">
+        <div class="feedback-breadcrumb">
+            <p><a href="index.html">Home</a> &gt; <a href="feedback.html">Feedback</a></p>
+        </div>
+
+        <div class="page-main-heading-feedback">
+            <h1>Feedback</h1>
+        </div>
+
+        <section class="feedback-form-section">
+            <form id="feedbackForm" class="feedback-form">
+                <div class="form-group">
+                    <label for="name">Name :</label>
+                    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    <span class="error-message" id="name-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="address">Address :</label>
+                    <textarea id="address" name="address" rows="5" placeholder="Enter your address"></textarea>
+                    <span class="error-message" id="address-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country :</label>
+                    <input type="text" id="country" name="country" placeholder="e.g., India">
+                    <span class="error-message" id="country-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email ID :</label>
+                    <input type="email" id="email" name="email" placeholder="e.g., yourname@example.com">
+                    <span class="error-message" id="email-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone1">Phone No 1 :</label>
+                    <input type="tel" id="phone1" name="phone1" placeholder="e.g., +91 1234567890">
+                    <span class="error-message" id="phone1-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone2">Phone No 2 :</label>
+                    <input type="tel" id="phone2" name="phone2" placeholder="Optional phone number">
+                    <span class="error-message" id="phone2-error"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="fax">Fax No :</label>
+                    <input type="tel" id="fax" name="fax" placeholder="Optional fax number">
+                    <span class="error-message" id="fax-error"></span>
+                </div>
+
+                <div class="form-group large-textarea">
+                    <label for="feedbackDetails">Feedback Details :</label>
+                    <textarea id="feedbackDetails" name="feedbackDetails" rows="10" placeholder="Enter your valuable feedback here..." required></textarea>
+                    <span class="error-message" id="feedbackDetails-error"></span>
+                </div>
+
+                <div class="form-group captcha-group">
+                    <label for="captchaInput">Verify :</label>
+                    <input type="text" id="captchaInput" name="captchaInput" placeholder="Enter CAPTCHA text" required>
+                    <div class="captcha-display" id="captchaDisplay"></div>
+                    <button type="button" id="changeCaptchaBtn" class="change-captcha-btn">Change Text</button>
+                    <span class="error-message" id="captchaInput-error"></span>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit" class="submit-btn">Submit</button>
+                    <button type="reset" class="reset-btn">Reset</button>
+                </div>
+                <div id="form-submission-message" style="text-align: center; margin-top: 20px; font-family: 'Lato', sans-serif; font-size: 1.1em;"></div>
+            </form>
+        </section>
+        <div id="feedbackModal" class="modal">
+            <div class="modal-content">
+                <span class="close-button">&times;</span>
+                <p id="modalMessage"></p>
+            </div>
+        </div>
+    </main>
+
+
+    <footer class="footer-bottom-bar">
+        <small>Copyright &copy; University of Pune. All rights reserved.</small>
+        <a href="#" aria-label="Back to top"><img src="images/icons8-send-letter-50.png" alt="back to top arrow"/></a>
+    </footer>
+    <script src="js/feedback.js"></script> 
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/admin-dashboard-style.css"/>
+</head>
+<body>
+  <div class="dashboard-container">
+    <div class="header">
+      <h1>Admin Dashboard</h1>
+      <div class="user-info">
+        <span id="welcomeMessage">Welcome, Admin</span>
+        <button class="logout-btn" onclick="logout()">Logout</button>
+      </div>
+    </div>
+
+    <div class="content-card">
+      <h2 class="section-title">Edit "Our History" Page</h2>
+
+      <div id="successMessage" class="success-message"></div>
+      <div id="errorMessage" class="error-message"></div>
+
+      <div id="loadingDiv" class="loading">
+        <div class="spinner"></div>
+        Loading history content...
+      </div>
+
+      <div id="historyContent" style="display: none;">
+        
+        <div class="history-section">
+          <h3 class="group-title">Page Headings</h3>
+          <div id="headingSection"></div>
+          <h4>Add New Heading</h4>
+          <input type="text" id="newHeadingText" placeholder="Enter heading text..." class="content-textarea" style="height: 50px;" />
+          <select id="newHeadingLevel" class="content-select">
+            <option value="h1">H1</option>
+            <option value="h2">H2</option>
+            <option value="h3">H3</option>
+            <option value="h4">H4</option>
+            <option value="h5">H5</option>
+            <option value="h6">H6</option>
+          </select>
+          <button class="add-btn" onclick="addNewHeading()">Add New Heading</button>
+        </div>
+
+        
+        <div class="history-section">
+          <h3 class="group-title">Page Paragraphs</h3>
+          <div id="paragraphSection"></div>
+          <h4>Add New Paragraph</h4>
+          <textarea id="newParaContent" class="content-textarea" placeholder="Enter content for the new paragraph..."></textarea>
+          <button class="add-btn" onclick="addNewParagraph()">Add New Paragraph</button>
+        </div>
+
+        
+        <div class="history-section">
+          <h3 class="group-title">Page Images</h3>
+
+          <div id="imageUploadSection">
+            <h4>Upload New Image</h4>
+            <input type="file" id="imageFile" accept="image/*" />
+            <input type="text" id="imageAltText" placeholder="Alt text (optional)" />
+            <input type="text" id="imageTitle" placeholder="Image title (optional)" />
+            <button class="add-btn" onclick="uploadImage()">Upload Image</button>
+          </div>
+
+          <div id="imagesGrid"></div>
+        </div>
+      </div>
+      
+     <div class="add-page-wrapper">
+        <div class="add-page-header" onclick="toggleAddPageForm()">
+            <h2>Add New Page</h2>
+                <span class="plus-icon">+</span>
+        </div>
+        <div id="addPageForm" class="add-page-form hidden">
+            <input type="text" id="newPageName" placeholder="Page name (e.g. ourvision)" />
+            <input type="text" id="newPageHeading" placeholder="Heading" />
+            <textarea id="newPageParagraph" placeholder="Paragraph"></textarea>
+            <input type="text" id="newPageImage" placeholder="Image path (e.g. /images/xyz.jpg)" />
+            <button onclick="createNewPage()">Create Page</button>
+        </div>
+    </div>
+  </div>
+    <div class="navigation-links">
+      <a href="ourhistory.html" class="nav-link" target="_blank">View History Page</a>
+      <a href="/" class="nav-link">Back to Website</a>
+    </div>
+  </div>
+
+  <script src="js/admin-dashboard.js"></script>
+</body>
+</html>

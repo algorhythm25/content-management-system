@@ -1,0 +1,239 @@
+@font-face {
+    font-family: 'Lato';
+    src: url('Lato Font/Lato-Regular.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'ChakraPetch';
+    src: url('Chakra Petch Font/ChakraPetch-Bold.ttf') format('woff');
+    font-weight: 400;
+    font-style: normal;
+}
+/* --- Base Body Styles --- */
+body {
+    font-family: 'ChakraPetch', sans-serif; /* A clean, modern font */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Horizontally center the signup container */
+    align-items: center; /* Vertically center the signup container */
+    min-height: 100vh; /* Ensure body takes at least full viewport height */
+    background-color: rgb(248, 187, 130);  /*Creamy Off-White background for the page */
+    color: rgb(57, 34, 14); /* Dark Brown default text color */
+    box-sizing: border-box;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+/* --- Signup Container Styling (Same as Login Container) --- */
+.signup-container { /* Renamed from .login-container to match your HTML */
+    background-color: #fff; /* Pure white for a clean, bright card */
+    padding: 25px;
+    border-radius: 10px; /* Slightly softer rounded corners */
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); /* Lighter, subtle shadow */
+    width: 100%;
+    max-width: 450px; /* Slightly wider to accommodate more fields if needed */
+    text-align: center;
+    box-sizing: border-box;
+    border: 1px solid rgba(222, 184, 135, 1); /* Color D: Tan/Light Brown subtle border */
+    animation: slideUpFadeIn 0.6s ease-out; /* Gentle entry animation */
+}
+
+@keyframes slideUpFadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- Header Styling (Adjusted for Signup) --- */
+.signup-header { /* Renamed from .login-header */
+    margin-bottom: 30px;
+}
+
+.signup-header h1 { /* Renamed from .login-header h1 */
+    font-size: 2.3em;
+    color: rgba(98, 48, 2, 1); /* Color A: Dark Brown for the main heading */
+    margin-bottom: 8px;
+    font-weight: 700; /* Bold for prominence */
+}
+
+.signup-header p { /* Renamed from .login-header p */
+    font-size: 1.05em;
+    color: rgba(120, 60, 10, 1); /* Color C: Medium Brown for sub-heading text */
+    margin-top: 0;
+}
+
+/* --- Error/Success Message Styling --- */
+.error-message {
+    color: #e74c3c; /* Standard red for clear error indication */
+    background-color: #fcebeb; /* Light red background */
+    border: 1px solid #e74c3c;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    display: none; /* Hidden by default, JavaScript will show it */
+    font-size: 0.9em;
+    text-align: left;
+}
+
+.success-message { /* New: Styling for success messages */
+    color: #28a745; /* Standard green for success */
+    background-color: #d4edda; /* Light green background */
+    border: 1px solid #28a745;
+    padding: 12px 15px;
+    border-radius: 6px;
+    margin-bottom: 25px;
+    display: none; /* Hidden by default, JavaScript will show it */
+    font-size: 0.9em;
+    text-align: left;
+}
+
+/* --- Form Group Styling (Same) --- */
+.form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 700; /* Bold labels for clear association */
+    color: rgba(98, 48, 2, 1); /* Color A: Dark Brown for labels */
+    font-size: 0.95em;
+}
+
+.form-control {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid rgba(222, 184, 135, 1); /* Color D: Tan/Light Brown subtle border */
+    border-radius: 6px; /* Slightly less rounded for a more structured feel */
+    font-size: 1em;
+    color: rgba(98, 48, 2, 1); /* Color A: Dark Brown text in inputs */
+    box-sizing: border-box;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transition */
+}
+
+.form-control::placeholder {
+    color: rgba(120, 60, 10, 0.7); /* Color C: Medium Brown with some transparency for placeholders */
+}
+
+.form-control:focus {
+    border-color: rgba(120, 60, 10, 1); /* Color C: Medium Brown on focus */
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(120, 60, 10, 0.2); /* Soft glow on focus */
+}
+
+/* --- Password Requirements Styling (New) --- */
+.password-requirements {
+    font-size: 0.85em;
+    color: rgba(120, 60, 10, 0.8); /* Color C with slight transparency */
+    margin-top: 5px;
+    text-align: left;
+    line-height: 1.4;
+}
+
+/* --- Signup Button Styling (Renamed from login-btn) --- */
+.signup-btn { /* Renamed from .login-btn */
+    width: 100%;
+    padding: 14px;
+    background-color: rgba(98, 48, 2, 1); /* Color A: Dark Brown button background */
+    color: rgba(255, 231, 210, 1); /* Color B: Creamy Off-White text on button */
+    border: none;
+    border-radius: 8px;
+    font-family: 'ChakraPetch', sans-serif;
+    font-size: 1.1em;
+    font-weight: 700; /* Bold button text */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+    margin-top: 15px;
+    letter-spacing: 0.5px;
+    box-shadow: 0 3px 8px rgba(98, 48, 2, 0.2); /* Subtle shadow for the button */
+}
+
+.signup-btn:hover { /* Renamed from .login-btn:hover */
+    background-color: rgba(120, 60, 10, 1); /* Color C: Medium Brown on hover */
+    transform: translateY(-2px); /* Gentle lift effect */
+    box-shadow: 0 5px 12px rgba(120, 60, 10, 0.3);
+}
+
+.signup-btn:active { /* Renamed from .login-btn:active */
+    background-color: rgba(98, 48, 2, 0.9); /* Slightly darker on click */
+    transform: translateY(0);
+    box-shadow: 0 2px 5px rgba(98, 48, 2, 0.2);
+}
+
+/* --- Login and Back Links (Renamed from signup-link, same styling) --- */
+.login-link, /* Renamed from .signup-link */
+.back-link {
+    margin-top: 25px;
+    font-size: 0.9em;
+    color: rgba(120, 60, 10, 1); /* Color C: Medium Brown for surrounding text */
+}
+
+.login-link p { /* Renamed from .signup-link p */
+    margin: 0; /* Remove default paragraph margin */
+}
+
+.login-link a, /* Renamed from .signup-link a */
+.back-link a {
+    color: rgba(98, 48, 2, 1); /* Color A: Dark Brown for the links themselves */
+    text-decoration: none;
+    font-weight: 700; /* Bold links for emphasis */
+    transition: color 0.3s ease, text-decoration 0.3s ease;
+}
+
+.login-link a:hover, /* Renamed from .signup-link a:hover */
+.back-link a:hover {
+    color: rgba(120, 60, 10, 1); /* Color C: Medium Brown on hover */
+    text-decoration: underline;
+}
+
+.back-link {
+    margin-top: 15px;
+}
+
+/* --- Responsive Adjustments (Same logic, slightly adjusted for signup container width) --- */
+@media (max-width: 550px) { /* Adjusted breakpoint slightly for wider signup form */
+    body {
+        padding: 15px;
+        align-items: flex-start; /* Align to top for better mobile scrolling if content is tall */
+    }
+
+    .signup-container { /* Renamed */
+        padding: 25px;
+        margin-top: 40px; /* Add some space from the top */
+        margin-bottom: 40px; /* Ensure space at the bottom */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Lighter shadow for mobile */
+    }
+
+    .signup-header h1 { /* Renamed */
+        font-size: 2em;
+    }
+
+    .signup-header p { /* Renamed */
+        font-size: 0.95em;
+    }
+
+    .form-group label {
+        font-size: 0.85em;
+    }
+
+    .form-control {
+        padding: 10px 12px;
+        font-size: 0.9em;
+    }
+
+    .signup-btn { /* Renamed */
+        padding: 12px;
+        font-size: 1em;
+    }
+
+    .login-link, /* Renamed */
+    .back-link {
+        margin-top: 20px;
+        font-size: 0.85em;
+    }
+
+    .password-requirements {
+        font-size: 0.8em;
+    }
+}

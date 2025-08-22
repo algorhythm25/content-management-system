@@ -1,0 +1,30 @@
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn.lock
+pnpm-lock.yaml
+dist/
+build/
+coverage/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Database dumps / backups
+*.sql
+*.dump
+*.bak
+
+# IDE & editor settings
+.vscode/
+.idea/
+
+# Logs
+logs/
+*.log
+
+# OS generated files
+.DS_Store
+Thumbs.db

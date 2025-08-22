@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style link="css/style.css"></style>
+</head>
+<body>
+    <header>
+    <div class="logo-left">
+            <img src="images/pucsd_logo.png" alt="PUCSD Logo" width="200"/>
+    </div>
+    <div class="header-text-container">
+        <big><b>PUNE UNIVERSITY</b></big><br>
+        <div class="underline-group">
+                <h2 class="underline-line"></h2>
+                <h2 class="underline-line"></h2>
+        </div>
+            <small class="department-tagline">Computer Science Department</small>
+        </div>
+    <div class="logo-right">
+        <a href="https://www.unipune.ac.in" target="_blank" ><img src="images/university_logo.png" class="logo2" alt="Pune University Logo" width="140"/></a>
+    </div>
+</header>
+
+<nav class="main-navigation">
+            <ul class="nav-list">
+            <li><a href="index.html" class="nav-link">Home</a></li>
+            <li class="has-dropdown">
+                <a class="nav-link">About Us</a>
+                <ul class="dropdown-list">
+                    <li><a href="ourhistory.html" class="dropdown-item">Our History</a></li>
+                    <li><a href="ourmission.html" class="dropdown-item">Our Mission</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a class="nav-link">Courses</a>
+                <ul class="dropdown-list">
+                    <li><a href="mcainfo.html" class="dropdown-item">MCA</a></li>
+                    <li><a href="mscinfo.html" class="dropdown-item">MSC</a></li>
+                </ul>
+            </li>
+            <li><a href="admission.html" class="nav-link">Admissions</a></li>
+            <li><a href="hoddesk.html" class="nav-link">HOD's Desk</a></li>
+            <li class="has-dropdown">
+                <a class="nav-link">People</a>
+                <ul class="dropdown-list">
+                    <li><a href="faculty.html" class="dropdown-item">Faculty</a></li>
+                    <li><a href="students.html" class="dropdown-item">Students</a></li>
+                </ul>
+            </li>
+            <li class="has-dropdown">
+                <a class="nav-link">Activity Cells</a>
+                <ul class="dropdown-list">
+                    <li><a href="placement_cell.html" class="dropdown-item">Placement Cell</a></li>
+                    <li><a href="csfg_cell.html" class="dropdown-item">CSFG Cell</a></li>
+                    <li><a href="alumni_cell.html" class="dropdown-item">Alumni Cell</a></li>
+                </ul>
+            </li>
+            <li><a href="sysadmin.html" class="nav-link">System Admin</a></li>
+            <li><a href="newsandevents.html" class="nav-link">News & Events</a></li>
+            <li><a href="contactus.html" class="nav-link">Contact Us</a></li>
+        </ul>
+</nav>
+
+<div class="main-content">
+    <div id="dynamic-content">
+
+    </div>
+</div>
+
+<footer class="footer-bottom-bar">
+        <small>Copyright @ University Of Pune. All rights reserved.</small>
+        <a href="#" aria-label="Back to top"><img src="images/icons8-send-letter-50.png" height="23" alt="back to top"/></a>
+</footer>
+<script>
+  async function loadNavLinks() {
+    try {
+      const res = await fetch('/api/pages'); // API route that returns title & slug
+      const pages = await res.json();
+
+      const nav = document.getElementById('nav-links');
+
+      pages.forEach(page => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = `/${page.slug}.html`;  // or `/pages/${page.slug}` if your routes differ
+        a.textContent = page.title;
+        li.appendChild(a);
+        nav.appendChild(li);
+      });
+
+    } catch (err) {
+      console.error('Error loading nav links:', err);
+    }
+  }
+
+  loadNavLinks();
+</script>
+<script src="js/Research.js"></script>
+</body>
+</html>

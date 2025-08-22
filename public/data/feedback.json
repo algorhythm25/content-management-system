@@ -1,0 +1,35 @@
+[
+    {
+        "timestamp": "2025-06-16 08:35:15",
+        "name": "Onkar Gangurde",
+        "address": "197\/3, vitthal nagar (opp.dawat society), shivaji nagar\njail road, nashik road",
+        "country": "India",
+        "email": "algorhythm2503@gmail.com",
+        "phone1": "09604312926",
+        "phone2": "",
+        "fax": "+2530 1234567",
+        "feedbackDetails": "improve it."
+    },
+    {
+        "timestamp": "2025-06-16 08:43:30",
+        "name": "Rohit Mane",
+        "address": "45\/2, empire building, pune",
+        "country": "India",
+        "email": "mahesh123@gmail.com",
+        "phone1": "096043135234",
+        "phone2": "09373792112",
+        "fax": "+2530 1234567",
+        "feedbackDetails": "Great Work."
+    },
+    {
+        "timestamp": "2025-06-16 10:34:27",
+        "name": "Satish",
+        "address": "45\/2, empire building, Pune",
+        "country": "India",
+        "email": "algorhythm2503@gmail.com",
+        "phone1": "07972700449",
+        "phone2": "01324576890",
+        "fax": "+2530 1234567",
+        "feedbackDetails": "change the button."
+    }
+]
